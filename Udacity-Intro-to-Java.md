@@ -19,4 +19,7 @@ string 的formatt是 `%s`
 
 `String first = (String)(text.subSequence(0,1));`
 
+## 截取最后一个字符
+
+`String n = (String)(text.subSequence(text.length()-1,text.length()));`
 
