@@ -14,3 +14,9 @@
 f float 
 
 string 的formatt是 `%s`
+
+## 截取第一个字符
+
+`String first = (String)(text.subSequence(0,1));`
+
+
