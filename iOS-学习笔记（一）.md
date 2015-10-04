@@ -12,4 +12,12 @@ You can now refer to your image by its name, just as you would any .png file.
 (E.g. [UIImage imageNamed:@"myImage"])
 
 
-**IB** means interface builder
+**IB** means interface builder, tells developers this is not ordinary function.
+
+Editor--> Size to fit content
+
+添加图片前先把button中的text删除
+
+
+
+
